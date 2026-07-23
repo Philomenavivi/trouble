@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "itemName": "Premium Leather Jacket",
+    "stockCount": 45,
+    "discountPrice": 129.99,
+    "isAvailable": true,
+    "sizeOptions": ["Small", "Medium", "Large"],
+    "dimensions": {
+      "weightKg": 1.2,
+      "widthCm": 55,
+      "heightCm": 75
+    },
+    "clearanceNotes": null
+  },
+  {
+    "id": 2,
+    "itemName": "Waterproof Windbreaker",
+    "stockCount": 110,
+    "discountPrice": 79.50,
+    "isAvailable": true,
+    "sizeOptions": ["Medium", "Large", "XL"],
+    "dimensions": {
+      "weightKg": 0.6,
+      "widthCm": 58,
+      "heightCm": 78
+    },
+    "clearanceNotes": "End of season sale"
+  },
+  {
+    "id": 3,
+    "itemName": "Classic Denim Vest",
+    "stockCount": 0,
+    "discountPrice": 45.00,
+    "isAvailable": false,
+    "sizeOptions": ["Small", "Medium"],
+    "dimensions": {
+      "weightKg": 0.8,
+      "widthCm": 52,
+      "heightCm": 70
+    },
+    "clearanceNotes": null
+  },
+  {
+    "id": 4,
+    "itemName": "Winter Down Parka",
+    "stockCount": 15,
+    "discountPrice": 199.99,
+    "isAvailable": true,
+    "sizeOptions": ["Large", "XL", "XXL"],
+    "dimensions": {
+      "weightKg": 1.8,
+      "widthCm": 62,
+      "heightCm": 85
+    },
+    "clearanceNotes": null
+    
+  }
+]
